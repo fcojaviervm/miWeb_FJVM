@@ -1,0 +1,19 @@
+body {
+    background-color: darkturquoise;
+}
+
+header {
+    background-color: darkgreen;
+    text-align: center;
+    border-radius: 30px;
+}
+
+.foto {
+    text-align: center;
+}
+
+footer {
+    background-color: cornsilk;
+    text-align: center;
+    border-radius: 30px;
+}
